@@ -20,8 +20,17 @@ App 会自动取 `models.json`。
 
 - `models/yangyang/yangyang_stream_qdq.onnx` 标准档 0.35s 块
 - `models/yangyang/yangyang_stream_b50_qdq.onnx` 省电档 0.55s 块
-- `models/yangyang/yangyang_stream_index.bin` ATRIIDX1 检索索引（128 表 / 768 维 / 1 万向量）
 - `base/hubert_dyn8.onnx`、`base/rmvpe_q8.onnx` 基础模型
+
+## 检索索引（可选，需手动导入）
+
+App 的仓库通道白名单只收 `*_stream_*.onnx`，清单里写 `_stream_index.bin` 会报「文件名不合法」，
+所以索引不放进清单。需要检索（音色更贴）时：
+
+1. 浏览器下载本仓库根目录的 `Yangyang_compressed.index`（31.6 MB，faiss 原始索引）
+2. MicMask → 变声 → AI 变声 → 导入模型 → **只选这个 `.index`**（文件名含音色名 `yangyang`，会挂到该音色上）
+
+不导入也能用：检索关闭时咬字更清楚，只是音色没那么贴原角色。
 
 ## 来源与授权
 
