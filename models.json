@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "name": "中文女声·秧秧",
+  "base": [
+    {
+      "name": "hubert_dyn8.onnx",
+      "url": "base/hubert_dyn8.onnx",
+      "sha256": "",
+      "size": 95224510
+    },
+    {
+      "name": "rmvpe_q8.onnx",
+      "url": "base/rmvpe_q8.onnx",
+      "sha256": "",
+      "size": 98719204
+    }
+  ],
+  "models": [
+    {
+      "id": "yangyang",
+      "name": "秧秧（鸣潮中配）",
+      "author": "Richopera / onnx 转换：MicMask tools/convert_rvc.py",
+      "desc": "中文女声 RVC v2 40k → 48k 流式（QDQ int8），含 ATRIIDX1 检索索引。男声用 +12 半音，检索 0.42。",
+      "license": "第三方模型，仅个人娱乐",
+      "gender": "female",
+      "files": [
+        {
+          "name": "yangyang_stream_qdq.onnx",
+          "url": "models/yangyang/yangyang_stream_qdq.onnx",
+          "sha256": "",
+          "size": 37020920
+        },
+        {
+          "name": "yangyang_stream_b50_qdq.onnx",
+          "url": "models/yangyang/yangyang_stream_b50_qdq.onnx",
+          "sha256": "",
+          "size": 37115401
+        },
+        {
+          "name": "yangyang_stream_index.bin",
+          "url": "models/yangyang/yangyang_stream_index.bin",
+          "sha256": "",
+          "size": 31153752
+        }
+      ]
+    }
+  ]
+}
